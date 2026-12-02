@@ -41,6 +41,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0202-happy-number](https://github.com/hima-agarwal-11/dailydsa/tree/master/0202-happy-number) |
 | [0204-count-primes](https://github.com/hima-agarwal-11/dailydsa/tree/master/0204-count-primes) |
 | [0224-basic-calculator](https://github.com/hima-agarwal-11/dailydsa/tree/master/0224-basic-calculator) |
+| [0231-power-of-two](https://github.com/hima-agarwal-11/dailydsa/tree/master/0231-power-of-two) |
 | [0258-add-digits](https://github.com/hima-agarwal-11/dailydsa/tree/master/0258-add-digits) |
 | [0319-bulb-switcher](https://github.com/hima-agarwal-11/dailydsa/tree/master/0319-bulb-switcher) |
 | [0400-nth-digit](https://github.com/hima-agarwal-11/dailydsa/tree/master/0400-nth-digit) |
@@ -145,6 +146,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0002-add-two-numbers](https://github.com/hima-agarwal-11/dailydsa/tree/master/0002-add-two-numbers) |
 | [0203-remove-linked-list-elements](https://github.com/hima-agarwal-11/dailydsa/tree/master/0203-remove-linked-list-elements) |
 | [0224-basic-calculator](https://github.com/hima-agarwal-11/dailydsa/tree/master/0224-basic-calculator) |
+| [0231-power-of-two](https://github.com/hima-agarwal-11/dailydsa/tree/master/0231-power-of-two) |
 | [0234-palindrome-linked-list](https://github.com/hima-agarwal-11/dailydsa/tree/master/0234-palindrome-linked-list) |
 ## Array
 |  |
@@ -510,6 +512,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0136-single-number](https://github.com/hima-agarwal-11/dailydsa/tree/master/0136-single-number) |
 | [0191-number-of-1-bits](https://github.com/hima-agarwal-11/dailydsa/tree/master/0191-number-of-1-bits) |
+| [0231-power-of-two](https://github.com/hima-agarwal-11/dailydsa/tree/master/0231-power-of-two) |
 | [0287-find-the-duplicate-number](https://github.com/hima-agarwal-11/dailydsa/tree/master/0287-find-the-duplicate-number) |
 | [0338-counting-bits](https://github.com/hima-agarwal-11/dailydsa/tree/master/0338-counting-bits) |
 | [0389-find-the-difference](https://github.com/hima-agarwal-11/dailydsa/tree/master/0389-find-the-difference) |
