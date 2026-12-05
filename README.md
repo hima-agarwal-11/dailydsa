@@ -285,6 +285,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3331-find-subtree-sizes-after-changes](https://github.com/hima-agarwal-11/dailydsa/tree/master/3331-find-subtree-sizes-after-changes) |
 | [3340-check-balanced-string](https://github.com/hima-agarwal-11/dailydsa/tree/master/3340-check-balanced-string) |
 | [3407-substring-matching-pattern](https://github.com/hima-agarwal-11/dailydsa/tree/master/3407-substring-matching-pattern) |
+| [3561-resulting-string-after-adjacent-removals](https://github.com/hima-agarwal-11/dailydsa/tree/master/3561-resulting-string-after-adjacent-removals) |
 | [3884-first-matching-character-from-both-ends](https://github.com/hima-agarwal-11/dailydsa/tree/master/3884-first-matching-character-from-both-ends) |
 ## Binary Search
 |  |
@@ -339,6 +340,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1249-minimum-remove-to-make-valid-parentheses](https://github.com/hima-agarwal-11/dailydsa/tree/master/1249-minimum-remove-to-make-valid-parentheses) |
 | [1541-minimum-insertions-to-balance-a-parentheses-string](https://github.com/hima-agarwal-11/dailydsa/tree/master/1541-minimum-insertions-to-balance-a-parentheses-string) |
 | [1614-maximum-nesting-depth-of-the-parentheses](https://github.com/hima-agarwal-11/dailydsa/tree/master/1614-maximum-nesting-depth-of-the-parentheses) |
+| [3561-resulting-string-after-adjacent-removals](https://github.com/hima-agarwal-11/dailydsa/tree/master/3561-resulting-string-after-adjacent-removals) |
 ## Design
 |  |
 | ------- |
@@ -556,6 +558,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2161-partition-array-according-to-given-pivot](https://github.com/hima-agarwal-11/dailydsa/tree/master/2161-partition-array-according-to-given-pivot) |
 | [2243-calculate-digit-sum-of-a-string](https://github.com/hima-agarwal-11/dailydsa/tree/master/2243-calculate-digit-sum-of-a-string) |
 | [3360-stone-removal-game](https://github.com/hima-agarwal-11/dailydsa/tree/master/3360-stone-removal-game) |
+| [3561-resulting-string-after-adjacent-removals](https://github.com/hima-agarwal-11/dailydsa/tree/master/3561-resulting-string-after-adjacent-removals) |
 ## Binary Search Tree
 |  |
 | ------- |
