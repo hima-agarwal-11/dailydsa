@@ -78,6 +78,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1742-maximum-number-of-balls-in-a-box](https://github.com/hima-agarwal-11/dailydsa/tree/master/1742-maximum-number-of-balls-in-a-box) |
 | [1822-sign-of-the-product-of-an-array](https://github.com/hima-agarwal-11/dailydsa/tree/master/1822-sign-of-the-product-of-an-array) |
 | [1952-three-divisors](https://github.com/hima-agarwal-11/dailydsa/tree/master/1952-three-divisors) |
+| [2235-add-two-integers](https://github.com/hima-agarwal-11/dailydsa/tree/master/2235-add-two-integers) |
 | [2409-count-days-spent-together](https://github.com/hima-agarwal-11/dailydsa/tree/master/2409-count-days-spent-together) |
 | [2427-number-of-common-factors](https://github.com/hima-agarwal-11/dailydsa/tree/master/2427-number-of-common-factors) |
 | [2455-average-value-of-even-numbers-that-are-divisible-by-three](https://github.com/hima-agarwal-11/dailydsa/tree/master/2455-average-value-of-even-numbers-that-are-divisible-by-three) |
