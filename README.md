@@ -46,6 +46,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0258-add-digits](https://github.com/hima-agarwal-11/dailydsa/tree/master/0258-add-digits) |
 | [0268-missing-number](https://github.com/hima-agarwal-11/dailydsa/tree/master/0268-missing-number) |
 | [0319-bulb-switcher](https://github.com/hima-agarwal-11/dailydsa/tree/master/0319-bulb-switcher) |
+| [0342-power-of-four](https://github.com/hima-agarwal-11/dailydsa/tree/master/0342-power-of-four) |
 | [0400-nth-digit](https://github.com/hima-agarwal-11/dailydsa/tree/master/0400-nth-digit) |
 | [0412-fizz-buzz](https://github.com/hima-agarwal-11/dailydsa/tree/master/0412-fizz-buzz) |
 | [0441-arranging-coins](https://github.com/hima-agarwal-11/dailydsa/tree/master/0441-arranging-coins) |
@@ -156,6 +157,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0224-basic-calculator](https://github.com/hima-agarwal-11/dailydsa/tree/master/0224-basic-calculator) |
 | [0231-power-of-two](https://github.com/hima-agarwal-11/dailydsa/tree/master/0231-power-of-two) |
 | [0234-palindrome-linked-list](https://github.com/hima-agarwal-11/dailydsa/tree/master/0234-palindrome-linked-list) |
+| [0342-power-of-four](https://github.com/hima-agarwal-11/dailydsa/tree/master/0342-power-of-four) |
 ## Array
 |  |
 | ------- |
@@ -539,6 +541,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0268-missing-number](https://github.com/hima-agarwal-11/dailydsa/tree/master/0268-missing-number) |
 | [0287-find-the-duplicate-number](https://github.com/hima-agarwal-11/dailydsa/tree/master/0287-find-the-duplicate-number) |
 | [0338-counting-bits](https://github.com/hima-agarwal-11/dailydsa/tree/master/0338-counting-bits) |
+| [0342-power-of-four](https://github.com/hima-agarwal-11/dailydsa/tree/master/0342-power-of-four) |
 | [0389-find-the-difference](https://github.com/hima-agarwal-11/dailydsa/tree/master/0389-find-the-difference) |
 | [0461-hamming-distance](https://github.com/hima-agarwal-11/dailydsa/tree/master/0461-hamming-distance) |
 | [0476-number-complement](https://github.com/hima-agarwal-11/dailydsa/tree/master/0476-number-complement) |
